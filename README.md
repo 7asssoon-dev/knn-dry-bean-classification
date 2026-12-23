@@ -35,7 +35,9 @@ Cross-validation on the training set (5-fold stratified, mean):
 | Dummy (most frequent class) | 0.2619 | 0.0593 |
 | KNN, k=5, no scaling | 0.7131 | 0.7129 |
 | KNN, k=5, StandardScaler | 0.9209 | 0.9339 |
-| KNN tuned (k=20, euclidean, distance) | 0.9376 | 0.9376 |
+| KNN tuned (k=20, euclidean, distance) | - | 0.9376 |
+
+The grid search was scored on macro F1 only, so the tuned row has no cross-validated accuracy of its own.
 
 Test set, tuned pipeline:
 
